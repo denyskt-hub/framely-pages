@@ -25,12 +25,12 @@
 
 <h1 id="privacy">Privacy Policy</h1>
 <p class="home"><a href="./">← Framely</a></p>
-<p class="updated">Last updated: 11 October 2026</p>
+<p class="updated">Last updated: 18 November 2026</p>
 
 <p>Framely respects your privacy. Your documents, projects, and preferences are stored locally on your Mac. We do not collect personal information such as names, email addresses, or contact details, and we have no user accounts or servers of our own.</p>
 
 <div class="callout">
-<strong>The short version:</strong> your screenshots and projects stay on your Mac. The only thing that leaves it is anonymous app-usage and crash information, plus whatever you choose to send to Apple when you upload to App Store Connect — and that goes directly from your Mac to Apple, never through us.
+<strong>The short version:</strong> your screenshots and projects stay on your Mac. The only thing that leaves it is anonymous app-usage and crash information, whatever you choose to send to Apple when you upload to App Store Connect, and whatever an AI agent you allow reads and passes to its own provider. None of it goes through us.
 </div>
 
 <h3>1. Analytics &amp; Diagnostics</h3>
@@ -48,10 +48,15 @@
 <p>If you choose to upload screenshots to App Store Connect from within Framely, you provide an App Store Connect API key that you create in your own App Store Connect account. The key is stored only in your Mac's Keychain and is used solely to make requests directly from your Mac to Apple's App Store Connect API. It is never written into your documents, never sent to us or to any third party, and never included in analytics or crash reports. You can remove it at any time from within the app or with Keychain Access.</p>
 <p>During an upload, your screenshots and the information needed to place them in your listing (such as app, version and language identifiers) are sent directly to Apple and handled under Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. The App Store Connect app you choose is remembered inside your project document so you are not asked again. Analytics for this feature record only counts (such as how many files and languages an upload contained) and a general category when an upload fails — never the key, your app's name, or the contents of your screenshots.</p>
 
-<h3>3. Purchases</h3>
+<h3>3. AI agents</h3>
+<p>Framely's agent support is off until you turn it on in Settings ▸ Agents. When it is on, an AI agent you run on your Mac (such as Claude Code or Codex) connects to Framely through a helper inside the app. The helper talks only to Framely on your Mac and makes no network connections of its own.</p>
+<p>Framely asks you before an agent's first call. An agent you allow can read and change the projects you have open, receive rendered images of their pages, and read files in a folder you choose to share with agents. What the agent does with that content, including sending it to its AI provider, is governed by that agent and its provider's privacy policy, not by Framely; we receive none of it. The names of agents you always allow are stored on your Mac, and the log of what agents did is kept in memory and cleared when Framely quits.</p>
+<p>Analytics for this feature record whether it is turned on, the name an agent gives itself (such as "Claude Code"), whether you allowed it, and counts such as calls made and files exported — never the contents of your projects.</p>
+
+<h3>4. Purchases</h3>
 <p>Framely uses Apple's StoreKit framework to handle the optional one-time Pro unlock purchase. Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a> applies to that transaction. We never see your payment details.</p>
 
-<h3>4. Information We Do NOT Collect</h3>
+<h3>5. Information We Do NOT Collect</h3>
 <ul>
   <li>No account, name, email address, or phone number.</li>
   <li>No contents of your screenshots, captions, or project documents.</li>
